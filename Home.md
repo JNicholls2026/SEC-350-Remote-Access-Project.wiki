@@ -9,15 +9,29 @@ wg showconf
 ```
 
 ## jump box Configuration
+The following commands generate and print the public and private key for the jump box:
+```
+wg genkey > wire_key
 
+cat wire_key
+
+wg pubkey < wire_key
+
+```
+
+The following commands will create a new interface on the jumpbox for wireguard called "wg0" and assigns it the address 172.16.0.1/29:
 ```
 ip link add dev wg0 type wireguard
 
 ip address add dev wg0 172.16.0.1/29
 
+wg set wg0 private-key ./private
+
 ip link set up dev wg0
+
 ```
 
+This configures MGMT as a peer to jump using the Public key created when creating the client on MGMT02:
 ```
 wg set wg0 peer **MGMT PUB Key** allowed-ips 172.16.0.2/29 endpoint 172.16.200.11:52973
 ```
