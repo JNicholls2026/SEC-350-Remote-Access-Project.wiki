@@ -53,7 +53,7 @@ This is the subnet that is created when creating a new vpn, it is the configurat
 
 ![image](https://github.com/user-attachments/assets/def5de14-26e4-45b1-ad6f-3abb7955af3e)
 
-This is the tunnel connection for jump. It is the public key and Endport IP of out Jump box.
+This is the tunnel connection for jump. It is the public key and End port IP of our Jump box.
 
 ![image](https://github.com/user-attachments/assets/f7df4b42-fa00-4a54-86c1-3d315fb5d053)
 
