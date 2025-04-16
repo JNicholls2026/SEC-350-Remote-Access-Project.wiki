@@ -63,15 +63,15 @@ Within Wireguard, to run it you go to the add tunnel feature at the bottom and s
 
 ![image](https://github.com/user-attachments/assets/53a53cc9-fdbb-4ac0-9d96-a758f67d2ad0)
 
-This is the subnet that is created when creating a new vpn, it is the configuration for the windows wireguard client
+This is the configuration of the MGMT02 wireguard interface and client
 
 ![image](https://github.com/user-attachments/assets/def5de14-26e4-45b1-ad6f-3abb7955af3e)
 
-This is the tunnel connection for jump. It is the public key and End port IP of our Jump box.
+This is the configuration for the peer tunnel connection to jump. It is the public key and End port IP of our Jump box.
 
 ![image](https://github.com/user-attachments/assets/f7df4b42-fa00-4a54-86c1-3d315fb5d053)
 
-Here we can see that our tunnel is working and the VPN is up.
+Here we can see the handshake between the two peers, which means that our tunnel is working and the VPN is up.
 
 ![image](https://github.com/user-attachments/assets/5aa6c7b9-ff93-4bf2-9b37-87842715a580)
 
